@@ -1,7 +1,10 @@
 SET UP
 1. Clone the repository into your eclipse-workspace
      > open terminal and cd to your eclipse-workspace directory
-     > type: git clone "https://github.com/evanjaram/CSE_360_Team_33.git"    (the quotes need to be included)
+     > on github click the green "code" button and copy the text
+![image](https://github.com/evanjaram/CSE_360_Team_33/assets/144750287/70f1fe8d-0ecc-4211-b991-543762d1058c)
+
+     > type: git clone "paste in the text"    (the quotes need to be included)
 2. In eclipse Import existing project into workspace
      > choose the repository that you just cloned
 
