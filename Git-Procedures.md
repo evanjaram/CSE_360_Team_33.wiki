@@ -1,13 +1,13 @@
 SET UP
 1. Clone the repository into your eclipse-workspace
-     open terminal and cd to your eclipse-workspace directory
-     type: git clone "https://github.com/evanjaram/CSE_360_Team_33.git"    (the quotes need to be included)
+     > open terminal and cd to your eclipse-workspace directory
+     > type: git clone "https://github.com/evanjaram/CSE_360_Team_33.git"    (the quotes need to be included)
 2. In eclipse Import existing project into workspace
-     choose the repository that you just cloned
+     > choose the repository that you just cloned
 
 TO MAKE CHANGES
 1. git checkout main
-   Always git pull in terminal before making any changes
+   > Always git pull in terminal before making any changes
 2. git checkout -b nameofbranch
 3. Make your changes in eclipse
 4. in terminal, git status to check that your changed files are there
@@ -16,6 +16,6 @@ TO MAKE CHANGES
 7. git push origin HEAD
 8. authenticate with your github account through the browser popup
 9. go to github page and create a new pull request
-   should be a button at the top of pull requests page
+   > should be a button at the top of pull requests page
 10. create the pr and tell teams chat to look at it
     if situation is dire, just complete the pr yourself
