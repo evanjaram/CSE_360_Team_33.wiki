@@ -6,11 +6,16 @@ SET UP
      choose the repository that you just cloned
 
 TO MAKE CHANGES
-1. Always git pull in terminal before making any changes
-2. Make your changes in eclipse
-3. in terminal, git status to check that your changed files are there
-4. git add .
-5. git commit -m "your commit message here"
-6. git push
-7. authenticate with your github account through the browser popup
-8. Check github page to confirm changes
+1. git checkout main
+   Always git pull in terminal before making any changes
+2. git checkout -b nameofbranch
+3. Make your changes in eclipse
+4. in terminal, git status to check that your changed files are there
+5. git add .
+6. git commit -m "your commit message here"
+7. git push origin HEAD
+8. authenticate with your github account through the browser popup
+9. go to github page and create a new pull request
+   should be a button at the top of pull requests page
+10. create the pr and tell teams chat to look at it
+    if situation is dire, just complete the pr yourself
