@@ -7,6 +7,7 @@ SET UP
      > type: git clone "paste in the text"    (the quotes need to be included)
 2. In eclipse Import existing project into workspace
      > choose the repository that you just cloned
+3. Follow the directions on canvas for setting build configuration and runtime environment
 
 TO MAKE CHANGES
 1. git checkout main
