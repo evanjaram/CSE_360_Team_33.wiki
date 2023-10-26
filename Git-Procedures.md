@@ -15,7 +15,7 @@ TO MAKE CHANGES
 2. git checkout -b nameofbranch
 3. Make your changes in eclipse
 4. in terminal, git status to check that your changed files are there
-5. git add .   (you may need to edit the gitignore file: open gitignore and delete anything inside that file and save it, do git add . again)
+5. git add .   (ALWAYS check the gitignore file: open gitignore and delete anything inside that file and save it, do git add . again)
 6. git commit -m "your commit message here"
 7. git push origin HEAD
 8. authenticate with your github account through the browser popup
